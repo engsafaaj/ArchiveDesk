@@ -1,0 +1,6 @@
+[build-system]
+requires=["setuptools","wheel"]
+
+[project]
+name="archivedesk"
+version="0.1.0"

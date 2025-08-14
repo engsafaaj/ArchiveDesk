@@ -1,0 +1,10 @@
+PySide6==6.7.2
+SQLAlchemy==2.0.32
+alembic==1.13.2
+loguru==0.7.2
+Pillow==10.4.0
+PyMuPDF==1.24.9
+pywin32==306; platform_system == "Windows"
+comtypes==1.4.5; platform_system == "Windows"
+pydantic==2.8.2
+pytest==8.2.0
