@@ -27,7 +27,6 @@ The system is ideal for organizations that need a **professional, offline deskto
 ## Tech Stack
 - **Python 3.11+**
 - **PySide6 (Qt 6)**
-- **SQLite** with **FTS5**
 - **SQLAlchemy 2.x** + **Alembic**
 - **Pydantic**
 - **loguru**
